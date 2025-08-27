@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style16.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+<button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+
+<section class="sub-header">
+<div class="topnav" id="myTopnav">
+  <a href="home.html" class="active"><i>HOME</i></a>
+  <a href="diamond.html"><i>DIAMOND COLLECTION</i></a>
+  <a href="special.html"><i>SPECIAL COLLECTION</i></a>
+  <a href="watches.html"><i>WATCHES</i></a>
+   <a href="contact"><i>CONTACT </i></a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+</div>
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+  <section class="about-us">
+
+       <div class="row">
+           <div class="about-col">
+             <h1><i><b><u>♥Our Most Exclusive Diamond Ring Design♥</u></b></i></h1>
+             <p><i>Birkat Elyon’s exclusive ring collection includes dazzling cocktail rings, designer-inspired styles, and elegant everyday choices in
+14k white, yellow, and rose gold, or platinum. Select one of our categories below and start exploring!
+
+ <br>We know that not every ring should be made the same, so we provide a wide variety of options. Additionally, we can customize rings to fit your specific needs. Some customers select one of our exquisite CZ rings as a wedding band due to its affordability. Others want the best quality cubic zirconia ring as a second ring for when they are traveling, so that loss or theft is less of a concern than with a high-priced diamond.<br>You have a Ruby Ring that you want to sell. Listing it as a “ Ruby Ring ” does no good! In fact, it won’t even get it noticed. Bland little Descriptions will not sell a thing. You might as well not even try! Here’s what I Recommend… Take a visit to your local Jeweler and get some feedback and info from them. Pick their brains! </i></p>
+                <a href="course.html" class="hero-btn red-btn">EXPLORE NOW</a>
+           </div>
+           <div class="about-col">
+             <img src="../../Documents/Unnamed Site 2/ring.jpg" >
+           </div>
+       </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+<section class="footer">
+<h1 style="color:black"><i><b><u>♥ About Us ♥</u></b></i> </h1>
+<p> <i>Pleasing, graceful, classic, shapely, heirloom-quality, handsome, lustrous –These are an excellent choice for vintage-inspired jewelry and simple, traditional designs because they suggest a slightly vintage, candlelit glamour.</i></p>
+<a href="#" class="fa fa-facebook"></a>
+<a href="#" class="fa fa-youtube"></a>
+<a href="#" class="fa fa-instagram"></a>
+
+<p><i> We Guys Made This Website With ♥ <br>ThankYou!</i>
+</section>
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+<script>
+var navLinks = document.getElementById("navLinks");
+function showMenu(){
+navLinks.style.right="0";
+}
+function hideMenu(){
+navLinks.style.right="-200px";
+}
+
+
+
+
+
+
+
+
+
+
+//Get the button
+var mybutton = document.getElementById("myBtn");
+
+// When the user scrolls down 20px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+
+
+</script>
+</body>
+</html>
